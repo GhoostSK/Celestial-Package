@@ -6,8 +6,8 @@
 		<Nullable>enable</Nullable>
 
 		<PackageId>Celestial.Dal.Ef.SqlServer</PackageId>
-		<Version>1.0.0</Version>
-		<Authors>Benyamin Mohami</Authors>
+		<Version>1.1.0</Version>
+		<Authors>Sadrakhoshnavaz</Authors>
 		<Company>Celestial</Company>
 		<Description>Entity Framework Core SQL Server utilities and repository base for Celestial projects.</Description>
 		<PackageProjectUrl>https://github.com/GhoostSK/Celestial-Package</PackageProjectUrl>

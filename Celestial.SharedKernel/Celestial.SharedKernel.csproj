@@ -4,14 +4,34 @@
 		<TargetFramework>net9.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-		<Version>1.0.0</Version>
-		<Authors>Sadra Khoshnavaz</Authors>
-		<Company>S.K</Company>
+
+		<!-- NuGet Metadata -->
 		<PackageId>Celestial.SharedKernel</PackageId>
-		<Description>Shared kernel for Mediator, Mapster and domain event patterns.</Description>
+		<Version>1.1.0</Version>
+		<Authors>Sadra Khoshnavaz</Authors>
+		<Company>Celestial</Company>
+		<Description>Shared kernel for Mediator, Mapster, and domain event patterns used across Celestial projects.</Description>
+		<PackageProjectUrl>https://github.com/GhoostSK/Celestial-Package</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/GhoostSK/Celestial-Package</RepositoryUrl>
+		<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageIcon>CelestialSharedKernel.png</PackageIcon>
+		<PackageTags>Celestial SharedKernel Mediator Mapster DomainEvents</PackageTags>
+
+		<!-- Packaging Behavior -->
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<IncludeSymbols>false</IncludeSymbols>
+		<IncludeSource>false</IncludeSource>
 	</PropertyGroup>
 
+	<!-- Extra files to include in the package -->
+	<ItemGroup>
+		<None Include="LICENSE.txt" Pack="true" PackagePath="" />
+		<None Include="README.md" Pack="true" PackagePath="" />
+		<None Include="CelestialSharedKernel.png" Pack="true" PackagePath="" />
+	</ItemGroup>
+
+	<!-- Dependencies -->
 	<ItemGroup>
 		<PackageReference Include="MediatR" Version="13.1.0" />
 		<PackageReference Include="Mapster" Version="7.4.0" />
