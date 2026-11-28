@@ -1,13 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFramework>net9.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 
 		<!-- NuGet Metadata -->
 		<PackageId>Celestial.SharedKernel</PackageId>
-		<Version>1.1.0</Version>
+		<Version>1.2.0</Version>
 		<Authors>Sadra Khoshnavaz</Authors>
 		<Company>Celestial</Company>
 		<Description>Shared kernel for Mediator, Mapster, and domain event patterns used across Celestial projects.</Description>
@@ -33,10 +33,10 @@
 
 	<!-- Dependencies -->
 	<ItemGroup>
-		<PackageReference Include="MediatR" Version="13.1.0" />
-		<PackageReference Include="Mapster" Version="7.4.0" />
-		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.0" />
-		<PackageReference Include="System.Text.Json" Version="9.0.0" />
+		<PackageReference Include="MediatR" Version="14.1.0" />
+		<PackageReference Include="Mapster" Version="10.0.7" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.8" />
+		<PackageReference Include="System.Text.Json" Version="10.0.8" />
 	</ItemGroup>
 
 </Project>
